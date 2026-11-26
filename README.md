@@ -20,6 +20,13 @@ while bulk data flows through F2FS as the flash-optimized device layer.
 
 Full design in [`docs/design.md`](docs/design.md).
 
+## References
+- **[`docs/papers/PAPERS.md`](docs/papers/PAPERS.md)** — curated papers &
+  white papers (F2FS, LFS, LSM-tree, erasure coding, ZNS) with offline PDFs.
+- **[`docs/papers/BUILD-SOURCES.md`](docs/papers/BUILD-SOURCES.md)** — reading
+  list for actually building it (SQLite/LMDB internals, FUSE, F2FS kernel docs,
+  OSTEP).
+
 ## Status
 Design / research phase. No code committed yet — this repo is open for
 brainstorming, comments, and contributions before an MVP.
